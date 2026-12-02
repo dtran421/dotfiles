@@ -4,7 +4,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Map ctrl+j/k to next/previous tab in Zen",
+                        "description": "Map option+shift+j/k to next/previous tab in Zen",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -18,7 +18,7 @@
                                 "from": {
                                     "key_code": "j",
                                     "modifiers": {
-                                        "mandatory": ["command", "shift"],
+                                        "mandatory": ["option", "shift"],
                                         "optional": ["any"]
                                     }
                                 },
@@ -42,7 +42,7 @@
                                 "from": {
                                     "key_code": "k",
                                     "modifiers": {
-                                        "mandatory": ["command", "shift"],
+                                        "mandatory": ["option", "shift"],
                                         "optional": ["any"]
                                     }
                                 },
