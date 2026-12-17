@@ -286,6 +286,10 @@ automatically-unhide-macos-hidden-apps = true
   run       = 'move-node-to-workspace B'
 
 [[on-window-detected]]
+  if.app-id = 'app.zen-browser.zen'
+  run       = 'move-node-to-workspace B'
+
+[[on-window-detected]]
   if.app-id = 'org.mozilla.firefox'
   run       = 'move-node-to-workspace S'
 
